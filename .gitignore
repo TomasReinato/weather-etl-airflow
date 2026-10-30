@@ -12,3 +12,4 @@ wheels/
 config/.env
 config/.env
 .env
+/data
