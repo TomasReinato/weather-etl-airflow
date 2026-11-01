@@ -13,3 +13,4 @@ config/.env
 config/.env
 .env
 /data
+data/*
