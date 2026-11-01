@@ -1,49 +1,48 @@
 {
     "coord": {
-        "lon": -46.6361,
-        "lat": -23.5475
+        "lon": -45.8869,
+        "lat": -23.1794
     },
     "weather": [
         {
-            "id": 500,
+            "id": 501,
             "main": "Rain",
-            "description": "light rain",
+            "description": "moderate rain",
             "icon": "10d"
         }
     ],
     "base": "stations",
     "main": {
-        "temp": 22.85,
-        "feels_like": 23.18,
-        "temp_min": 21.75,
-        "temp_max": 24.49,
-        "pressure": 1012,
-        "humidity": 76,
-        "sea_level": 1012,
-        "grnd_level": 923
+        "temp": 27.27,
+        "feels_like": 28.51,
+        "temp_min": 27.27,
+        "temp_max": 27.27,
+        "pressure": 1014,
+        "humidity": 61,
+        "sea_level": 1014,
+        "grnd_level": 945
     },
     "visibility": 10000,
     "wind": {
-        "speed": 3.13,
-        "deg": 250,
-        "gust": 3.13
+        "speed": 3.6,
+        "deg": 10
     },
     "rain": {
-        "1h": 0.14
+        "1h": 1.15
     },
     "clouds": {
         "all": 75
     },
-    "dt": 1793382162,
+    "dt": 1793561739,
     "sys": {
         "type": 1,
-        "id": 8394,
+        "id": 8434,
         "country": "BR",
-        "sunrise": 1793348508,
-        "sunset": 1793395106
+        "sunrise": 1793521079,
+        "sunset": 1793567769
     },
     "timezone": -10800,
-    "id": 3448439,
-    "name": "S\u00e3o Paulo",
+    "id": 3448636,
+    "name": "S\u00e3o Jos\u00e9 dos Campos",
     "cod": 200
 }
