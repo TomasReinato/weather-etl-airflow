@@ -7,6 +7,13 @@ logging.basicConfig(level = logging.INFO, format='%(asctime)s - %(levelname)s -%
 
 path_name = Path(__file__).parent.parent / 'data' / 'weather_data.json'
 columns_names_to_drop = ['weather', 'weather_icon', 'sys.type']
+columns_schema = [
+    "base", "visibility", "datetime", "timezone", "city_id", "city_name", "code",
+    "longitude", "latitude", "temperature", "feels_like", "temp_min", "temp_max",
+    "pressure", "humidity", "sea_level", "grnd_level", "wind_speed", "wind_deg",
+    "wind_gust", "clouds", "sys_id", "country", "sunrise", "sunset",
+    "weather_id", "weather_main", "weather_description",
+]
 columns_names_to_rename = {
         "base": "base",
         "visibility": "visibility",
@@ -91,5 +98,6 @@ def data_transformations():
     df = drop_columns(df, columns_names_to_drop)
     df = rename_columns(df, columns_names_to_rename)
     df = normalize_datetime_columns(df, columns_to_normalize_datetime)
+    df = df.reindex(columns=columns_schema)
     logging.info("✓ Transformações concluídas\n")
     return df
