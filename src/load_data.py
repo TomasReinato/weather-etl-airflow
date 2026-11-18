@@ -14,7 +14,7 @@ load_dotenv(env_path)
 user = os.getenv('DATABASE_USER')
 password = os.getenv('DATABASE_PASSWORD')
 database = os.getenv('DATABASE')
-host = 'localhost'
+host = os.getenv("WEATHER_DB_HOST", "localhost")
 
 def get_engine():
     logging.info(f"→ Conectando em {host}:5432/{database}")
